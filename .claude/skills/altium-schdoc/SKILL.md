@@ -1,6 +1,6 @@
 ---
 name: altium-schdoc
-description: Parses Altium .SchDoc schematics into named netlists without an Altium licence, using olefile-based tools from the altium-schdoc-tools repo. Use when the user hands over a .SchDoc file and asks what is connected to a pin, to trace a net, to extract a netlist, or to explain what a schematic does. Triggers on Altium, SchDoc, schematic, netlist, trace net, pin connections, Altium Schaltplan, Netzliste, Schaltplan interpretieren, Netzliste extrahieren.
+description: Parses Altium .SchDoc schematics into named netlists without an Altium licence, using olefile-based tools from the altium-schdoc-tools repo. Use when the user hands over a .SchDoc file and asks what is connected to a pin, to trace a net, to extract a netlist, or to explain what a schematic does. Not for KiCad schematics (.kicad_sch) or a board layout. Triggers on Altium, SchDoc, schematic, netlist, trace net, pin connections, Altium Schaltplan, Netzliste, Schaltplan interpretieren, Netzliste extrahieren.
 ---
 
 # Altium .SchDoc netlist extraction
