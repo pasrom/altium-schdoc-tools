@@ -33,7 +33,7 @@ Two engines, complementary — pick by what the question needs:
 
 Do NOT use the upstream `a3ng7n/Altium-Schematic-Parser` from PyPI: on modern
 Altium exports it collapses the whole sheet into one mega-net (three bugs, see
-[docs/altium-schdoc-format.md](../../../docs/altium-schdoc-format.md)). Only
+[docs/altium-schdoc-format.md](https://github.com/pasrom/altium-schdoc-tools/blob/main/docs/altium-schdoc-format.md#the-three-bugs-in-the-public-a3ng7n-parser)). Only
 the fork's fix branch works.
 
 ## TL;DR: designator-level nets (this repo)
@@ -84,7 +84,7 @@ parse /path/to/Sheet.SchDoc -f net-list -o nets.json
   Altium treats same-designator/same-pin-number instances as one physical
   pin, this tool does not. Before reporting a pin as unconnected, check
   whether the same designator+pin appears, connected, elsewhere. Details:
-  [docs/altium-schdoc-format.md](../../../docs/altium-schdoc-format.md#multi-part-components-the-same-designator-drawn-twice).
+  [docs/altium-schdoc-format.md](https://github.com/pasrom/altium-schdoc-tools/blob/main/docs/altium-schdoc-format.md#multi-part-components-the-same-designator-drawn-twice).
 
 ## Interpreting results
 
@@ -100,5 +100,5 @@ parse /path/to/Sheet.SchDoc -f net-list -o nets.json
 
 OLE structure, record framing, record-type table, the exact pin hot-end
 formula and the OwnerIndex convention:
-[docs/altium-schdoc-format.md](../../../docs/altium-schdoc-format.md) in this
-repo. Read it before parsing records by hand or debugging a broken net.
+[docs/altium-schdoc-format.md](https://github.com/pasrom/altium-schdoc-tools/blob/main/docs/altium-schdoc-format.md),
+also in the clone. Read it before parsing records by hand or debugging a broken net.
